@@ -1,0 +1,6 @@
+node_modules/
+.test-cache/
+scripts/*.json
+scripts/chart.png
+scripts/.test-cache/
+*.log

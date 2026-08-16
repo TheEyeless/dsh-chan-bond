@@ -1,0 +1,44 @@
+{
+  "name": "dsh-chan-bond",
+  "version": "0.1.0",
+  "description": "国债期货缠论指标看板插件 - DeepSeek Harness Web 右上角可缩放可回溯的缠论看板（TL/T/TF/TS 主连：实时/1m/5m/30m/日/周/月，分型/笔/线段/中枢/走势/买卖点可切换）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "plugin",
+    "dsh-plugin",
+    "chan",
+    "czsc",
+    "缠论",
+    "国债期货",
+    "treasury",
+    "期货",
+    "K线"
+  ],
+  "license": "MIT"
+}
